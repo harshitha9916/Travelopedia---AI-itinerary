@@ -1,5 +1,7 @@
 # AI Travel Planner - Project Setup
 
+Note - This is the public version of our ongoing group project, which is actively being developed in a private repository.
+
 This is the base setup for the AI Travel Planner project. This document will help team members set up their development environment and start contributing.
 
 ## Project Overview
